@@ -1,0 +1,23 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36408.4 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{888888A0-9F3D-457C-B088-3A5042F75D52}") = "3NLIDTS-IvanMar-02pyAI", "3NLIDTS-IvanMar-02pyAI\3NLIDTS-IvanMar-02pyAI.pyproj", "{9B2A46BB-C16C-499A-88A2-89E84A42102F}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{9B2A46BB-C16C-499A-88A2-89E84A42102F}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{9B2A46BB-C16C-499A-88A2-89E84A42102F}.Release|Any CPU.ActiveCfg = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {07B63A16-CC62-42C4-B7AB-2DE8194B0BA4}
+	EndGlobalSection
+EndGlobal
